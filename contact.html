@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Comfy Eye Clinic</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="contact.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="header-container">
+            <a href="home.html" class="logo-link">
+                <img class="logo" src="images/logo.jpeg" alt="Comfy Eye Clinic Logo">
+            </a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="service.html">Services</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="contact.html" class="btn btn-primary header-cta">Book Appointment</a>
+            <button class="mobile-toggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- PAGE HERO -->
+        <section class="page-hero">
+            <div class="container">
+                <span class="section-eyebrow light">Get In Touch</span>
+                <h1>Contact Us</h1>
+                <p>Have a question or want to book an appointment? We'd love to hear from you.</p>
+            </div>
+        </section>
+
+        <!-- CONTACT INFO CARDS -->
+        <section class="contact-info-section">
+            <div class="container">
+                <div class="contact-info-grid">
+                    <article class="info-card">
+                        <div class="service-icon">📍</div>
+                        <h3>Visit Us</h3>
+                        <p>E6 Adeniran Ogunsanya Shoprite Mail ,<br>surulere, Lagos 100001 Nigeria</p>
+                    </article>
+                    <article class="info-card">
+                        <div class="service-icon">📞</div>
+                        <h3>Call Us</h3>
+                        <p><a href="tel:+23408033631815">+234 080 3363 1815</a><br>
+                            <a href="tel:+23408033631815">+234 080 3363 1815</a>
+                        </p>
+                    </article>
+                    <article class="info-card">
+                        <div class="service-icon">✉️</div>
+                        <h3>Email Us</h3>
+                        <p><a href="mailto:hello@comfyeyeclinic.com">hello@comfyeyeclinic.com</a></p>
+                    </article>
+                    <article class="info-card">
+                        <div class="service-icon">🕒</div>
+                        <h3>Working Hours</h3>
+                        <p>Mon – Fri: 8am – 6pm<br>Sat: 9am – 3pm<br>Sun: Closed</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT FORM + MAP -->
+        <section class="contact-main-section">
+            <div class="container contact-main-grid">
+                <!-- FORM -->
+                <div class="contact-form-wrap">
+                    <span class="section-eyebrow">Send a Message</span>
+                    <h2>Book an Appointment</h2>
+                    <p class="form-intro">Fill out the form below and our team will get back to you within 24 hours.</p>
+
+                    <form class="contact-form" id="contactForm" novalidate>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name</label>
+                                <input type="text" id="firstName" name="firstName" placeholder="John" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name</label>
+                                <input type="text" id="lastName" name="lastName" placeholder="Doe" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+234 000 000 0000">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service">Service of Interest</label>
+                            <select id="service" name="service">
+                                <option value="">Select a service…</option>
+                                <option>Basic Eye Screening</option>
+                                <option>Routine Eye Assessment</option>
+                                <option>Eye Care Counseling</option>
+                                <option>Dry Eye Treatment</option>
+                                <option>Low Vision Specialist</option>
+                                <option>Driver's Field Test</option>
+                                <option>Glaucoma Screening</option>
+                                <option>Ocular Disease Diagnosis</option>
+                                <option>Diabetic Eye Screening</option>
+                                <option>Medical Eye Disease Care</option>
+                                <option>Sunglasses & Frames</option>
+                                <option>Contact Lenses & Solutions</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Tell us how we can help you…"
+                                required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                        <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+
+                <!-- MAP / SIDE INFO -->
+                <aside class="contact-side">
+                    <div class="map-card">
+                        <div class="map-embed">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3964.214041293188!2d3.355098574992608!3d6.494562093497584!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103b8d7188d54fb9%3A0x97f5cbaa9d70c132!2sTinzwave%20Technology%20Innovations!5e0!3m2!1sen!2sng!4v1794673972139!5m2!1sen!2sng" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                        </div>
+                    </div>
+
+                    <div class="emergency-card">
+                        <h3>Need urgent care?</h3>
+                        <p>For eye emergencies, call us directly and we'll prioritize your visit.</p>
+                        <a href="tel:+23408033631815" class="btn btn-light">Call Now</a>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta-section">
+            <div class="container cta-content">
+                <h2>We're here to help you see clearly.</h2>
+                <p>Reach out today — our team is ready to answer your questions.</p>
+                <a href="tel:+23408033631815" class="btn btn-light">Call Us Today</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div>
+                <h3>Comfy Eye Clinic</h3>
+                <p>Premium eye care with a personal touch.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="service.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <p>hello@comfyeyeclinic.com</p>
+                <p>+234 080 3363 1815</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Comfy Eye Clinic. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        const toggle = document.querySelector('.mobile-toggle');
+        const nav = document.querySelector('.main-nav');
+        toggle.addEventListener('click', () => nav.classList.toggle('open'));
+
+        // Simple front-end form feedback (no backend yet)
+        const form = document.getElementById('contactForm');
+        const note = document.getElementById('formNote');
+
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            if (!form.checkValidity()) {
+                note.textContent = 'Please fill in all required fields correctly.';
+                note.classList.remove('success');
+                note.classList.add('error');
+                return;
+            }
+            note.textContent = '✓ Thank you! Your message has been received. We\'ll be in touch shortly.';
+            note.classList.remove('error');
+            note.classList.add('success');
+            form.reset();
+        });
+    </script>
+</body>
+
+</html>
