@@ -8,20 +8,20 @@
 }
 
 :root {
-    --primary: #1e3a8a;
-    --primary-light: #3b5bdb;
-    --primary-dark: #142a63;
-    --accent: #22d3ee;
-    --text-dark: #0f172a;
+    --primary: #0ea5e9;          /* sky blue */
+    --primary-light: #38bdf8;    /* lighter sky */
+    --primary-dark: #0284c7;     /* deeper sky */
+    --accent: #7dd3fc;           /* pale sky accent */
+    --text-dark: #0c4a6e;        /* deep sky-blue text */
     --text-muted: #475569;
-    --bg-light: #f8fafc;
+    --bg-light: #f0f9ff;         /* very light sky tint */
     --bg-white: #ffffff;
-    --border: #e2e8f0;
+    --border: #e0f2fe;           /* sky-tinted border */
     --error: #dc2626;
     --success: #16a34a;
-    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
-    --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
-    --shadow-lg: 0 20px 50px rgba(15, 23, 42, 0.12);
+    --shadow-sm: 0 1px 2px rgba(2, 132, 199, 0.06);
+    --shadow-md: 0 8px 24px rgba(2, 132, 199, 0.10);
+    --shadow-lg: 0 20px 50px rgba(2, 132, 199, 0.15);
     --radius: 14px;
     --radius-lg: 22px;
     --font-body: 'Inter', system-ui, -apple-system, sans-serif;
@@ -74,13 +74,13 @@ a {
 .btn-primary {
     background: var(--primary);
     color: #fff;
-    box-shadow: 0 8px 20px rgba(30, 58, 138, 0.25);
+    box-shadow: 0 8px 20px rgba(14, 165, 233, 0.25);
 }
 
 .btn-primary:hover {
     background: var(--primary-dark);
     transform: translateY(-2px);
-    box-shadow: 0 12px 28px rgba(30, 58, 138, 0.35);
+    box-shadow: 0 12px 28px rgba(14, 165, 233, 0.35);
 }
 
 .btn-light {
@@ -194,7 +194,7 @@ a {
 
 /* ============ PAGE HERO ============ */
 .page-hero {
-    background: linear-gradient(135deg, var(--primary-dark), var(--primary), #2c4fbf);
+    background: linear-gradient(135deg, var(--primary-dark), var(--primary), var(--primary-light));
     color: #fff;
     padding: 100px 0 90px;
     text-align: center;
@@ -209,7 +209,7 @@ a {
     right: -60px;
     width: 260px;
     height: 260px;
-    background: radial-gradient(circle, rgba(34, 211, 238, 0.25), transparent 70%);
+    background: radial-gradient(circle, rgba(125, 211, 252, 0.35), transparent 70%);
     border-radius: 50%;
 }
 
@@ -220,7 +220,7 @@ a {
     left: -80px;
     width: 300px;
     height: 300px;
-    background: radial-gradient(circle, rgba(59, 91, 219, 0.35), transparent 70%);
+    background: radial-gradient(circle, rgba(56, 189, 248, 0.35), transparent 70%);
     border-radius: 50%;
 }
 
@@ -239,7 +239,7 @@ a {
 
 .page-hero p {
     font-size: 1.08rem;
-    color: rgba(255, 255, 255, 0.88);
+    color: rgba(255, 255, 255, 0.9);
     max-width: 640px;
     margin: 0 auto;
 }
@@ -312,7 +312,7 @@ a {
 .service-icon {
     width: 52px;
     height: 52px;
-    background: linear-gradient(135deg, #eef2ff, #e0f2fe);
+    background: linear-gradient(135deg, #e0f2fe, #bae6fd);
     border-radius: 14px;
     display: flex;
     align-items: center;
@@ -430,7 +430,7 @@ a {
 .form-group select:focus,
 .form-group textarea:focus {
     border-color: var(--primary);
-    box-shadow: 0 0 0 4px rgba(30, 58, 138, 0.12);
+    box-shadow: 0 0 0 4px rgba(14, 165, 233, 0.15);
 }
 
 .form-note {
@@ -466,7 +466,7 @@ a {
     position: relative;
     width: 100%;
     height: 300px;
-    background: #e2e8f0;
+    background: #e0f2fe;          /* sky-tinted map placeholder */
 }
 
 .map-embed iframe {
@@ -492,7 +492,7 @@ a {
 }
 
 .emergency-card {
-    background: linear-gradient(135deg, var(--primary-dark), var(--primary), #2c4fbf);
+    background: linear-gradient(135deg, var(--primary-dark), var(--primary), var(--primary-light));
     color: #fff;
     padding: 36px 30px;
     border-radius: var(--radius-lg);
@@ -506,7 +506,7 @@ a {
 }
 
 .emergency-card p {
-    color: rgba(255, 255, 255, 0.85);
+    color: rgba(255, 255, 255, 0.9);
     font-size: 0.95rem;
     margin-bottom: 22px;
     line-height: 1.6;
@@ -515,7 +515,7 @@ a {
 /* ============ CTA ============ */
 .cta-section {
     padding: 90px 0;
-    background: linear-gradient(135deg, var(--primary-dark), var(--primary), #2c4fbf);
+    background: linear-gradient(135deg, var(--primary-dark), var(--primary), var(--primary-light));
     color: #fff;
     text-align: center;
 }
@@ -527,15 +527,15 @@ a {
 }
 
 .cta-content p {
-    color: rgba(255, 255, 255, 0.85);
+    color: rgba(255, 255, 255, 0.9);
     font-size: 1.08rem;
     margin-bottom: 32px;
 }
 
 /* ============ FOOTER ============ */
 .site-footer {
-    background: #0a1226;
-    color: rgba(255, 255, 255, 0.72);
+    background: #0c4a6e;          /* deep sky blue footer */
+    color: rgba(255, 255, 255, 0.78);
     padding: 70px 0 0;
 }
 
@@ -584,11 +584,11 @@ a {
 }
 
 .footer-bottom {
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
     padding: 22px 24px;
     text-align: center;
     font-size: 0.85rem;
-    color: rgba(255, 255, 255, 0.55);
+    color: rgba(255, 255, 255, 0.6);
 }
 
 /* ============ RESPONSIVE ============ */

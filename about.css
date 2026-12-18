@@ -8,18 +8,18 @@
 }
 
 :root {
-    --primary: #1e3a8a;
-    --primary-light: #3b5bdb;
-    --primary-dark: #142a63;
-    --accent: #22d3ee;
-    --text-dark: #0f172a;
+    --primary: #0ea5e9;          /* sky blue */
+    --primary-light: #38bdf8;    /* lighter sky */
+    --primary-dark: #0284c7;     /* deeper sky */
+    --accent: #7dd3fc;           /* pale sky accent */
+    --text-dark: #0c4a6e;        /* deep sky-blue text */
     --text-muted: #475569;
-    --bg-light: #f8fafc;
+    --bg-light: #f0f9ff;         /* very light sky tint */
     --bg-white: #ffffff;
-    --border: #e2e8f0;
-    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
-    --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
-    --shadow-lg: 0 20px 50px rgba(15, 23, 42, 0.12);
+    --border: #e0f2fe;           /* sky-tinted border */
+    --shadow-sm: 0 1px 2px rgba(2, 132, 199, 0.06);
+    --shadow-md: 0 8px 24px rgba(2, 132, 199, 0.10);
+    --shadow-lg: 0 20px 50px rgba(2, 132, 199, 0.15);
     --radius: 14px;
     --radius-lg: 22px;
     --font-body: 'Inter', system-ui, -apple-system, sans-serif;
@@ -71,13 +71,13 @@ a {
 .btn-primary {
     background: var(--primary);
     color: #fff;
-    box-shadow: 0 8px 20px rgba(30, 58, 138, 0.25);
+    box-shadow: 0 8px 20px rgba(14, 165, 233, 0.25);
 }
 
 .btn-primary:hover {
     background: var(--primary-dark);
     transform: translateY(-2px);
-    box-shadow: 0 12px 28px rgba(30, 58, 138, 0.35);
+    box-shadow: 0 12px 28px rgba(14, 165, 233, 0.35);
 }
 
 .btn-light {
@@ -186,7 +186,7 @@ a {
 
 /* ============ PAGE HERO ============ */
 .page-hero {
-    background: linear-gradient(135deg, var(--primary-dark), var(--primary), #2c4fbf);
+    background: linear-gradient(135deg, var(--primary-dark), var(--primary), var(--primary-light));
     color: #fff;
     padding: 100px 0 90px;
     text-align: center;
@@ -202,7 +202,7 @@ a {
 
 .page-hero p {
     font-size: 1.08rem;
-    color: rgba(255, 255, 255, 0.88);
+    color: rgba(255, 255, 255, 0.9);
     max-width: 640px;
     margin: 0 auto;
 }
@@ -270,7 +270,7 @@ a {
     font-size: 0.72rem;
     text-transform: uppercase;
     letter-spacing: 0.08em;
-    color: rgba(255, 255, 255, 0.82);
+    color: rgba(255, 255, 255, 0.85);
 }
 
 .about-text h2 {
@@ -303,7 +303,7 @@ a {
     flex-shrink: 0;
     width: 48px;
     height: 48px;
-    background: linear-gradient(135deg, #eef2ff, #e0f2fe);
+    background: linear-gradient(135deg, #e0f2fe, #bae6fd);
     border-radius: 12px;
     display: flex;
     align-items: center;
@@ -389,7 +389,7 @@ a {
 .service-icon {
     width: 52px;
     height: 52px;
-    background: linear-gradient(135deg, #eef2ff, #e0f2fe);
+    background: linear-gradient(135deg, #e0f2fe, #bae6fd);
     border-radius: 14px;
     display: flex;
     align-items: center;
@@ -414,7 +414,7 @@ a {
 /* ============ CTA ============ */
 .cta-section {
     padding: 90px 0;
-    background: linear-gradient(135deg, var(--primary-dark), var(--primary), #2c4fbf);
+    background: linear-gradient(135deg, var(--primary-dark), var(--primary), var(--primary-light));
     color: #fff;
     text-align: center;
 }
@@ -426,15 +426,15 @@ a {
 }
 
 .cta-content p {
-    color: rgba(255, 255, 255, 0.85);
+    color: rgba(255, 255, 255, 0.9);
     font-size: 1.08rem;
     margin-bottom: 32px;
 }
 
 /* ============ FOOTER ============ */
 .site-footer {
-    background: #0a1226;
-    color: rgba(255, 255, 255, 0.72);
+    background: #0c4a6e;          /* deep sky blue footer */
+    color: rgba(255, 255, 255, 0.78);
     padding: 70px 0 0;
 }
 
@@ -483,11 +483,11 @@ a {
 }
 
 .footer-bottom {
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
     padding: 22px 24px;
     text-align: center;
     font-size: 0.85rem;
-    color: rgba(255, 255, 255, 0.55);
+    color: rgba(255, 255, 255, 0.6);
 }
 
 /* ============ RESPONSIVE ============ */

@@ -8,18 +8,19 @@
 }
 
 :root {
-    --primary: #1e3a8a;
-    --primary-light: #3b5bdb;
-    --primary-dark: #142a63;
-    --accent: #22d3ee;
-    --text-dark: #0f172a;
-    --text-muted: #475569;
-    --bg-light: #f8fafc;
+    --primary: #0ea5e9;          /* sky blue */
+    --primary-light: #7dd3fc;    /* very light sky */
+    --primary-dark: #0284c7;     /* deeper sky */
+    --accent: #bae6fd;           /* pale sky accent */
+    --text-dark: #0c4a6e;        /* deep sky-blue text */
+    --text-muted: #64748b;
+    --bg-light: #ffffff;         /* white */
     --bg-white: #ffffff;
-    --border: #e2e8f0;
-    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
-    --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
-    --shadow-lg: 0 20px 50px rgba(15, 23, 42, 0.12);
+    --bg-tint: #f0f9ff;          /* subtle sky tint */
+    --border: #e0f2fe;           /* sky-tinted border */
+    --shadow-sm: 0 1px 2px rgba(2, 132, 199, 0.06);
+    --shadow-md: 0 8px 24px rgba(2, 132, 199, 0.10);
+    --shadow-lg: 0 20px 50px rgba(2, 132, 199, 0.15);
     --radius: 14px;
     --radius-lg: 22px;
     --font-body: 'Inter', system-ui, -apple-system, sans-serif;
@@ -71,23 +72,24 @@ a {
 .btn-primary {
     background: var(--primary);
     color: #fff;
-    box-shadow: 0 8px 20px rgba(30, 58, 138, 0.25);
+    box-shadow: 0 8px 20px rgba(14, 165, 233, 0.25);
 }
 
 .btn-primary:hover {
     background: var(--primary-dark);
     transform: translateY(-2px);
-    box-shadow: 0 12px 28px rgba(30, 58, 138, 0.35);
+    box-shadow: 0 12px 28px rgba(14, 165, 233, 0.35);
 }
 
 .btn-light {
     background: #fff;
     color: var(--primary);
+    border-color: var(--primary);
 }
 
 .btn-light:hover {
-    background: var(--accent);
-    color: var(--text-dark);
+    background: var(--primary);
+    color: #fff;
     transform: translateY(-2px);
 }
 
@@ -96,7 +98,7 @@ a {
     position: sticky;
     top: 0;
     z-index: 100;
-    background: rgba(255, 255, 255, 0.85);
+    background: rgba(255, 255, 255, 0.9);
     backdrop-filter: blur(12px);
     border-bottom: 1px solid var(--border);
 }
@@ -186,12 +188,13 @@ a {
 
 /* ============ PAGE HERO ============ */
 .page-hero {
-    background: linear-gradient(135deg, var(--primary-dark), var(--primary), #2c4fbf);
-    color: #fff;
+    background: linear-gradient(135deg, #ffffff, #e0f2fe, #bae6fd);
+    color: var(--text-dark);
     padding: 100px 0 90px;
     text-align: center;
     position: relative;
     overflow: hidden;
+    border-bottom: 1px solid var(--border);
 }
 
 .page-hero::before {
@@ -201,7 +204,7 @@ a {
     right: -60px;
     width: 260px;
     height: 260px;
-    background: radial-gradient(circle, rgba(34, 211, 238, 0.25), transparent 70%);
+    background: radial-gradient(circle, rgba(14, 165, 233, 0.18), transparent 70%);
     border-radius: 50%;
 }
 
@@ -212,7 +215,7 @@ a {
     left: -80px;
     width: 300px;
     height: 300px;
-    background: radial-gradient(circle, rgba(59, 91, 219, 0.35), transparent 70%);
+    background: radial-gradient(circle, rgba(56, 189, 248, 0.18), transparent 70%);
     border-radius: 50%;
 }
 
@@ -227,11 +230,12 @@ a {
     line-height: 1.15;
     margin-bottom: 16px;
     letter-spacing: -0.02em;
+    color: var(--primary-dark);
 }
 
 .page-hero p {
     font-size: 1.08rem;
-    color: rgba(255, 255, 255, 0.88);
+    color: var(--text-muted);
     max-width: 640px;
     margin: 0 auto;
 }
@@ -248,7 +252,7 @@ a {
 }
 
 .section-eyebrow.light {
-    color: var(--accent);
+    color: #fff;
 }
 
 .section-heading {
@@ -262,6 +266,7 @@ a {
     font-size: clamp(2rem, 3.4vw, 2.8rem);
     margin-bottom: 14px;
     line-height: 1.2;
+    color: var(--text-dark);
 }
 
 .section-heading p {
@@ -317,13 +322,14 @@ a {
 .service-icon {
     width: 52px;
     height: 52px;
-    background: linear-gradient(135deg, #eef2ff, #e0f2fe);
+    background: var(--bg-tint);
     border-radius: 14px;
     display: flex;
     align-items: center;
     justify-content: center;
     font-size: 1.5rem;
     margin-bottom: 20px;
+    color: var(--primary);
 }
 
 .service-card h3 {
@@ -343,7 +349,7 @@ a {
 /* ============ VALUES / WHY CHOOSE US ============ */
 .values-section {
     padding: 100px 0;
-    background: var(--bg-light);
+    background: var(--bg-tint);
 }
 
 .values-grid {
@@ -401,7 +407,7 @@ a {
 /* ============ CTA ============ */
 .cta-section {
     padding: 90px 0;
-    background: linear-gradient(135deg, var(--primary-dark), var(--primary), #2c4fbf);
+    background: linear-gradient(135deg, var(--primary), var(--primary-light));
     color: #fff;
     text-align: center;
 }
@@ -410,18 +416,19 @@ a {
     font-family: var(--font-heading);
     font-size: clamp(1.8rem, 3.4vw, 2.8rem);
     margin-bottom: 14px;
+    color: #fff;
 }
 
 .cta-content p {
-    color: rgba(255, 255, 255, 0.85);
+    color: rgba(255, 255, 255, 0.92);
     font-size: 1.08rem;
     margin-bottom: 32px;
 }
 
 /* ============ FOOTER ============ */
 .site-footer {
-    background: #0a1226;
-    color: rgba(255, 255, 255, 0.72);
+    background: #0c4a6e;          /* deep sky blue footer */
+    color: rgba(255, 255, 255, 0.78);
     padding: 70px 0 0;
 }
 
@@ -470,11 +477,11 @@ a {
 }
 
 .footer-bottom {
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
     padding: 22px 24px;
     text-align: center;
     font-size: 0.85rem;
-    color: rgba(255, 255, 255, 0.55);
+    color: rgba(255, 255, 255, 0.6);
 }
 
 /* ============ RESPONSIVE ============ */
